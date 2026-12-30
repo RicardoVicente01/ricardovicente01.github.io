@@ -40,16 +40,14 @@
 <body>
 
     <!-- 1. Evento de clique / alteração num elemento (Título) -->
-    <h1 id="titulo">Passa por aqui!</h1>
+    <h2 id="titulo">1.Passa por aqui!</h2>
 
-    <!-- 2. Eventos do rato (Botões de cores com data-attributes) -->
-    <div>
-        <button class="color" data-color="lightcoral">Red</button>
-        <button class="color" data-color="plum">Purple</button>
-        <button class="color" data-color="moccasin">Orange</button>
-    </div>
+    <!-- 2. Eventos do rato (Botões de cores sem div a envolver) -->
+    <button class="color" data-color="lightcoral">Red</button>
+    <button class="color" data-color="plum">Purple</button>
+    <button class="color" data-color="moccasin">Orange</button>
 
-    <br>
+    <br><br>
 
     <!-- 3. Evento de seleção (Select com cores e uso do this) -->
     <p>4. Escolha uma cor:
@@ -80,12 +78,12 @@
         <option value="column-reverse">column-reverse</option>
     </select>
 
-    <div class="flex-container">
-        <div class="bola"></div>
-        <div class="bola"></div>
-        <div class="bola"></div>
-        <div class="bola"></div>
-    </div>
+    <section class="flex-container">
+        <p class="bola"></p>
+        <p class="bola"></p>
+        <p class="bola"></p>
+        <p class="bola"></p>
+    </section>
 
     <!-- 7. Exercício onsubmit (Nome e Idade) -->
     <form id="form-idade">
@@ -94,6 +92,7 @@
         <button type="submit">Submit</button>
     </form>
     <h2 id="resultado-idade"></h2>
+
     <!-- 7. Temporizador com setInterval -->
     <h2>7. Automatic Counter: <span id="auto-counter">0</span></h2>
 
@@ -117,19 +116,19 @@
             }
         });
 
-        // --- Evento 2: Cliques nos botões de cores (com querySelectorAll, forEach e dataset) ---
+        // --- Evento 2: Cliques nos botões de cores ---
         document.querySelectorAll("button.color").forEach((button) => {
             button.addEventListener('click', () => {
                 document.body.style.backgroundColor = button.dataset.color;
             });
         });
 
-        // --- Evento 3: Mudança de cor através de um <select> usando 'this' ---
+        // --- Evento 3: Mudança de cor através de um <select> ---
         document.querySelector('#select-cores').addEventListener('change', function() {
             document.body.style.backgroundColor = this.value;
         });
 
-        // --- Evento 4: Submissão de formulário (onsubmit) ---
+        // --- Evento 4: Submissão de formulário ---
         const formulario = document.querySelector('#meu-formulario');
         const inputNome = document.querySelector('#nome-utilizador');
         const saudacao = document.querySelector('#saudacao');
@@ -149,7 +148,7 @@
             contadorDisplay.textContent = contador;
         });
 
-        // --- Evento 6: Controlo de Flexbox com Select e 'this' ---
+        // --- Evento 6: Controlo de Flexbox com Select ---
         document.querySelector('#select-flex').addEventListener('change', function() {
             document.querySelector('.flex-container').style.flexDirection = this.value;
         });
@@ -161,22 +160,18 @@
         const resultadoIdade = document.querySelector('#resultado-idade');
 
         formIdade.addEventListener('submit', (e) => {
-            e.preventDefault(); // Para não recarregar a página[cite: 6]
+            e.preventDefault();
             resultadoIdade.textContent = `Olá, o ${inputNomeIdade.value} tem ${inputIdade.value}!`;
         });
 
-        // Se não existe a chave counter em localStorage, inicializamos[cite: 6].
+        // --- Evento 8: Local Storage ---
         if (!localStorage.getItem('counter')) {
             localStorage.setItem('counter', 0);
         }
 
-        // Elemento do display do contador com Local Storage
         const counterDisplay = document.querySelector('#counter-display');
-
-        // Quando carregada a página, devemos atualizar o elemento que mostra o counter[cite: 6]
         counterDisplay.textContent = localStorage.getItem('counter');
 
-        // Botão Incrementar
         document.querySelector('#btn-inc').addEventListener('click', () => {
             let contador = parseInt(localStorage.getItem('counter'));
             contador++;
@@ -184,7 +179,6 @@
             localStorage.setItem('counter', contador);
         });
 
-        // Botão Decrementar
         document.querySelector('#btn-dec').addEventListener('click', () => {
             let contador = parseInt(localStorage.getItem('counter'));
             contador--;
@@ -192,14 +186,13 @@
             localStorage.setItem('counter', contador);
         });
 
-        // Botão Reset
         document.querySelector('#btn-reset').addEventListener('click', () => {
             let contador = 0;
             counterDisplay.textContent = contador;
             localStorage.setItem('counter', contador);
         });
 
-        // --- Evento 7: Temporizador com setInterval ---
+        // --- Temporizador com setInterval ---
         let contadorAuto = 0;
 
         function count() {
@@ -207,7 +200,6 @@
             document.querySelector('#auto-counter').textContent = contadorAuto;
         }
 
-        // Executa a função count a cada 1000 milissegundos (1 segundo)[cite: 9]
         setInterval(count, 1000);
     </script>
 
