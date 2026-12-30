@@ -3,42 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab 5 - Eventos 1.0</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            line-height: 1.6;
-        }
-        button {
-            padding: 6px 12px;
-            margin-right: 5px;
-            cursor: pointer;
-        }
-        input[type="text"] {
-            padding: 6px;
-            font-size: 14px;
-        }
-        .flex-container {
-            height: 200px;
-            background-color: #e0e0e0;
-            display: flex;
-            flex-direction: row; /* valor inicial */
-            align-items: center;
-            gap: 10px;
-            margin-top: 15px;
-            padding: 10px;
-        }
-        .bola {
-            width: 30px;
-            height: 30px;
-            background-color: #3498db;
-            border-radius: 50%;
-        }
-    </style>
+    <title>Lab 5 - Eventos 2.0</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <h1>Página "artilhada" com Eventos 2.0</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+        </nav>
+    </header>
 
+<<<<<<< HEAD
     <!-- 1. Evento de clique / alteração num elemento (Título) -->
     <h2 id="titulo">1.Passa por aqui!</h2>
 
@@ -48,36 +24,78 @@
     <button class="color" data-color="moccasin">Orange</button>
 
     <br><br>
+=======
+    <main>
+        <!-- 1. Passa por aqui! -->
+        <section>
+            <p id="texto-passa">1. Passa por aqui!</p>
+        </section>
 
-    <!-- 3. Evento de seleção (Select com cores e uso do this) -->
-    <p>4. Escolha uma cor:
-        <select id="select-cores">
-            <option value="white">White</option>
-            <option value="lightcoral">Red</option>
-            <option value="lightblue">Blue</option>
-        </select>
-    </p>
+        <!-- 2. Pinta-me (com data-color e querySelectorAll) -->
+        <section>
+            <p>
+                <span id="titulo-pinta">2. Pinta-me</span>
+                <button class="color" data-color="red">Red</button>
+                <button class="color" data-color="green">Green</button>
+                <button class="color" data-color="blue">Blue</button>
+            </p>
+        </section>
 
-    <!-- 4. Evento de formulário (Submit) -->
-    <form id="meu-formulario">
-        <input type="text" id="nome-utilizador" placeholder="Nome" required>
-        <button type="submit">Submeter</button>
-    </form>
-    <h2 id="saudacao"></h2>
+        <!-- 3. Experimenta escrever... -->
+        <section>
+            <p>
+                3. Experimenta escrever...
+                <br>
+                <input type="text" id="input-escrever">
+            </p>
+        </section>
+>>>>>>> b6207c78872e9c494f958258735c38887cfd2c51
 
+        <!-- 4. Escolha uma cor (com select e this) -->
+        <section>
+            <p>
+                4. Escolha uma cor:
+                <select id="select-cor">
+                    <option value="white">White</option>
+                    <option value="red">Red</option>
+                    <option value="blue">Blue</option>
+                </select>
+            </p>
+        </section>
+
+        <!-- 5. Conta! -->
+        <section>
+            <p>
+                5. <button id="button-conta">Conta!</button>
+                <span id="valor-contador">72</span>
+            </p>
+        </section>
+
+<<<<<<< HEAD
     <!-- 5. Contador simples -->
     <h1 id="contador-display">0</h1>
     <button id="botao-conta">Conta!</button>
+=======
+        <!-- 6. Formulário com onsubmit -->
+        <section>
+            <form>
+                6.
+                <input type="text" id="input-nome" placeholder="insira o seu nome">
+                <input type="text" id="input-idade" placeholder="insira a sua idade">
+                <input type="submit" value="Submit">
+            </form>
+            <p id="mensagem-dados"></p>
+        </section>
+>>>>>>> b6207c78872e9c494f958258735c38887cfd2c51
 
-    <!-- 6. Exercício Select Flex -->
-    <h2>6. Controlo de Flexbox com Select</h2>
-    <select id="select-flex">
-        <option value="row">row</option>
-        <option value="row-reverse">row-reverse</option>
-        <option value="column">column</option>
-        <option value="column-reverse">column-reverse</option>
-    </select>
+        <!-- 7. Automatic Counter com setInterval -->
+        <section>
+            <p>
+                7. Automatic Counter: <span id="auto-contador">0</span>
+            </p>
+        </section>
 
+<<<<<<< HEAD
     <section class="flex-container">
         <p class="bola"></p>
         <p class="bola"></p>
@@ -202,6 +220,23 @@
 
         setInterval(count, 1000);
     </script>
+=======
+        <!-- Contador Avançado com Local Storage -->
+        <section>
+            <h2>Contador Local Storage</h2>
+            <p>Valor atual: <span id="contador-valor">0</span></p>
+            <button id="btn-incrementar">Incrementar</button>
+            <button id="btn-decrementar">Decrementar</button>
+            <button id="btn-reset">Reset</button>
+        </section>
+    </main>
 
+    <footer>
+        <p>DIW 2026</p>
+    </footer>
+>>>>>>> b6207c78872e9c494f958258735c38887cfd2c51
+
+    <!-- Script no final do body -->
+    <script src="scripts/main.js"></script>
 </body>
 </html>
