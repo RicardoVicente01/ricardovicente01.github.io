@@ -1,63 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lab 4 - Interatividade com JavaScript</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header>
-      <h1>Laboratório 4 - Eventos e DOM</h1>
-      <p>Explorando a interatividade com JavaScript</p>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 4</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Lab 4</h1>
 
-    <main>
-      <!-- Secção do Contador -->
-      <section class="card">
-        <h2>Contador Dinâmico</h2>
-        <p>Cliques efetuados: <span id="contador">0</span></p>
-        <button id="btn-contar">Incrementar</button>
-      </section>
+  <main>
+    <p id="passar" data-texto-hover="1. Obrigado por passares!">1. Passa por aqui!</p>
 
-      <!-- Secção de Eventos de Rato -->
-      <section class="card">
-        <h2>Interações com o Rato</h2>
+    <p id="pintar">2. Pinta-me!</p>
+    <button data-cor="red">Red</button>
+    <button data-cor="green">Green</button>
+    <button data-cor="blue">Blue</button>
 
-        <!-- 1. Click e DblClick -->
-        <button id="btn-interativo">Clica-me ou Faz Duplo Clique!</button>
-        <p id="texto-evento">
-          Passa o rato ou interage com os elementos abaixo.
-        </p>
+    <p>3. Experimenta escrever...</p>
+    <input id="escrever" data-cores="red yellow pink blue gray">
 
-        <!-- 2. Mouseover e Mouseout -->
-        <div id="caixa-hover">
-          Passa o rato por cima de mim (Mouseover / Mouseout)
-        </div>
+    <p>4. Escolha uma cor:</p>
+    <input id="cor">
+    <button id="submeter">submeter</button>
 
-        <!-- 3. Mousemove -->
-        <div id="area-movimento">
-          Move o rato aqui dentro! Coordenadas:
-          <span id="coords">X: 0, Y: 0</span>
-        </div>
-      </section>
+    <p id="contador">5. <button id="conta">Conta!</button> <span>0</span></p>
+  </main>
 
-      <!-- Secção com Imagem -->
-      <section class="card">
-        <h2>Elemento Visual</h2>
-        <img
-          id="minha-imagem"
-          src="images/fotografia.png"
-          alt="Fotografia de Exemplo"
-        />
-      </section>
-    </main>
+  <footer>
+    <p>Interfaces Web!</p>
+  </footer>
 
-    <footer>
-      <p>DIW 2026 - Programação Web</p>
-    </footer>
-
-    <!-- Importação do script no final do body (Boas Práticas) -->
-    <script src="scripts/main.js"></script>
-  </body>
+  <script src="scripts/main.js"></script>
+</body>
 </html>

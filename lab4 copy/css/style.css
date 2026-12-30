@@ -1,0 +1,14 @@
+#contentorFlex {
+  height: 200px;
+  background-color: lightgray;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.bola {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: blue;
+}

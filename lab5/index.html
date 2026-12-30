@@ -67,7 +67,7 @@
 
     <!-- 5. Contador simples -->
     <h1 id="contador-display">0</h1>
-    <button id="btn-conta">Conta!</button>
+    <button id="botao-conta">Conta!</button>
 
     <!-- 6. Exercício Select Flex -->
     <h2>6. Controlo de Flexbox com Select</h2>
@@ -139,11 +139,11 @@
         });
 
         // --- Evento 5: Contador dinâmico ---
-        const btnConta = document.querySelector('#btn-conta');
+        const botaoConta = document.querySelector('#btn-conta');
         const contadorDisplay = document.querySelector('#contador-display');
         let contador = 0;
 
-        btnConta.addEventListener('click', () => {
+        botaoConta.addEventListener('click', () => {
             contador++;
             contadorDisplay.textContent = contador;
         });
